@@ -10,24 +10,12 @@
  */
 class Solution {
     public ListNode middleNode(ListNode head) {
-        // brute force 
-        // first we count the length of the ll 
-        // find the middle (cnt/2)+1
-        // traverse the till the middle node and return it
-        ListNode temp = head;
-        int cnt=0;
-        while(temp!=null){
-            cnt++;
-            temp=temp.next;
+        // optimal we uses the slow and fast pointer 
+        ListNode slow=head,fast=head;
+        while(fast!=null && fast.next!=null){
+            slow=slow.next;
+            fast=fast.next.next;
         }
-        int m=(cnt/2)+1;
-        temp=head;
-        while(temp != null){
-            m--;
-            if(m==0) return temp;
-            temp=temp.next;
-        }
-        return null;
-
+        return slow;
     }
 }

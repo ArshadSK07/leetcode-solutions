@@ -11,12 +11,21 @@
  */
 public class Solution {
     public ListNode detectCycle(ListNode head) {
-        HashMap<ListNode,Boolean> map = new HashMap();
-        ListNode temp = head;
-        while(temp!= null){
-            if(map.containsKey(temp)) return temp;
-            map.put(temp,true);
-            temp=temp.next;
+        // optimal way
+        // step 1 detect loop
+        // step 2 find starting point move slow from head and fast by one step
+        ListNode slow=head,fast=head;
+        while(fast!=null && fast.next!=null){
+            slow=slow.next;
+            fast=fast.next.next;
+            if(slow==fast){
+                slow=head;
+                while(slow!=fast){
+                    slow=slow.next;
+                    fast=fast.next;
+                }
+                return slow;
+            }
         }
         return null;
     }

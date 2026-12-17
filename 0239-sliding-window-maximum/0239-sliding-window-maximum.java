@@ -10,11 +10,14 @@ class data{
 class Solution {
     public int[] maxSlidingWindow(int[] arr, int k) {
         PriorityQueue<data> pq=new PriorityQueue<>((d1,d2) -> d2.ele-d1.ele);
-        ArrayList<Integer> ans = new ArrayList<>();
+        // ArrayList<Integer> ans = new ArrayList<>();
+        int [] ans = new int[arr.length-k+1];
+        int idx=0;
         for(int i=0;i<k;i++){
             pq.offer(new data(arr[i],i));
         }
-        ans.add(pq.peek().ele);
+        // ans.add(pq.peek().ele);
+        ans[idx++]=pq.peek().ele;
         for(int i=k;i<arr.length;i++){
             pq.offer(new data(arr[i],i));
             int l=i-k+1;
@@ -22,12 +25,10 @@ class Solution {
             while(pq.isEmpty()==false && pq.peek().idx < l)
                 pq.poll();
             if(pq.peek().idx >=l){
-                ans.add(pq.peek().ele);
+                // ans.add(pq.peek().ele);
+                ans[idx++]=pq.peek().ele;
             }
         }
-        int [] res= new int[ans.size()];
-        for(int i=0;i<ans.size();i++)
-            res[i]=ans.get(i);
-        return res;
+        return ans;
     }
 }

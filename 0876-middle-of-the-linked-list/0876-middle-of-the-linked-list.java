@@ -10,12 +10,14 @@
  */
 class Solution {
     public ListNode middleNode(ListNode head) {
-        // optimal we uses the slow and fast pointer 
-        ListNode slow=head,fast=head;
-        while(fast!=null && fast.next!=null){
+        ListNode slow=head;
+        ListNode fast=head;
+        while(fast!= null && fast.next!= null){
             slow=slow.next;
             fast=fast.next.next;
         }
         return slow;
     }
 }
+
+// tc o(n)+n/2 for finding length

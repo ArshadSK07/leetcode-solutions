@@ -10,23 +10,23 @@
  */
 class Solution {
     public ListNode partition(ListNode head, int x) {
-        ListNode dummyleft=new ListNode(-1);
-        ListNode dummyright = new ListNode(-1);
-        ListNode res1=dummyleft;
-        ListNode res2=dummyright;
-        ListNode temp=head;
+        ListNode dummy1=new ListNode(-1);
+        ListNode dummy2 = new ListNode(-1);
+        ListNode t1 = dummy1;
+        ListNode t2 = dummy2;
+        ListNode temp = head;
         while(temp != null){
             if(temp.val < x){
-                res1.next=temp;
-                res1=res1.next;
+                t1.next=temp;
+                t1=t1.next;
             }else{
-                res2.next=temp;
-                res2=res2.next;
+                t2.next=temp;
+                t2=t2.next;
             }
             temp=temp.next;
         }
-        res2.next=null;
-        res1.next=dummyright.next;
-        return dummyleft.next;
+        t1.next=dummy2.next;
+        t2.next=null;
+        return dummy1.next;
     }
 }

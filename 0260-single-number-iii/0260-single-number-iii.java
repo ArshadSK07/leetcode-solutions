@@ -1,16 +1,19 @@
 class Solution {
     public int[] singleNumber(int[] nums) {
-        Map<Integer , Integer > map= new HashMap();
+        long xor=0;
         for(int n : nums)
-            map.put(n,map.getOrDefault(n,0)+1);
-        // List<Integer> li = new ArrayList();
-        int [] res = new int[2];
-        int idx=0;
-        for(int n : nums){
-            if(map.get(n)==1 )
-                res[idx++]=n;
+            xor^=n;
+        long rightmostdifferentbit = (xor & xor -1)^xor;
+        int b1=0;
+        int b2 =0;
+        for(int n: nums )
+        {
+            if((n& rightmostdifferentbit )>0)
+                b1^=n;
+            else 
+                b2^=n;
         }
-        return res;
+        return new int []{b1,b2};
             
     }
 }

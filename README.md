@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0029-divide-two-integers](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0202-happy-number](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0319-bulb-switcher) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0191-number-of-1-bits](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0191-number-of-1-bits) |

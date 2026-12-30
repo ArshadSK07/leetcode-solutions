@@ -1,7 +1,7 @@
 class Solution {
     public static void fun(List<Integer> list, int k, HashSet<ArrayList<Integer>> ans,int n){
         if(list.size() == k){
-            Collections.sort(list);
+            // Collections.sort(list);
             ans.add(new ArrayList(list));
             return;
         }

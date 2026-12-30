@@ -1,5 +1,5 @@
 class Solution {
-    public static void fun(List<Integer> list, int k, HashSet<ArrayList<Integer>> ans,int n){
+    public static void fun(List<Integer> list, int k, List<List<Integer>> ans,int n){
         if(list.size() == k){
             // Collections.sort(list);
             ans.add(new ArrayList(list));
@@ -20,13 +20,14 @@ class Solution {
         }
     }
     public List<List<Integer>> combine(int n, int k) {
-        HashSet<ArrayList<Integer>> ans = new HashSet();
+        List<List<Integer>> ans = new ArrayList();
         List<Integer> list= new ArrayList();
         fun(list,k,ans,n);
-        List<List<Integer>> res= new ArrayList();
-        for(List<Integer> li : ans){
-            res.add(new ArrayList(li));
-        }
-        return res;
+        // List<List<Integer>> res= new ArrayList();
+        // for(List<Integer> li : ans){
+        //     res.add(new ArrayList(li));
+        // }
+        // return res;
+        return ans;
     }
 }

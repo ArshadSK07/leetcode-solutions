@@ -12,7 +12,7 @@ class Solution {
             i=1;
         
         for(;i<=n;i++){
-            if(list.isEmpty() == false && i == list.get(list.size()-1))
+            if(list.isEmpty() == false &&  list.contains(i))
                 continue;
             list.add(i);
             fun(list,k,ans,n);

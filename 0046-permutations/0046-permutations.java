@@ -1,24 +1,22 @@
 class Solution {
-    public static void func(int [] arr , int idx , List<Integer> list, List<List<Integer>> ans,boolean [] visited){
+    public static void func(int [] arr , int idx ,  List<List<Integer>> ans){
         if(idx == arr.length){
-            ans.add(new ArrayList(list));
+            ArrayList<Integer> temp = new ArrayList();
+            for(int ele : arr)
+                temp.add(ele);
+            ans.add(temp);
             return;
         }
-        for(int i=0;i<arr.length;i++){
-            if(visited[i] == false){
-                list.add(arr[i]);
-                visited[i]=true;
-                func(arr,idx+1,list,ans,visited);
-                visited[i]=false;
-                list.remove(list.size()-1);
-            }
+        for(int i=idx;i<arr.length;i++){
+            arr[i]=arr[i]+arr[idx]-(arr[idx]=arr[i]);
+            func(arr,idx+1,ans);
+            arr[i]=arr[i]+arr[idx]-(arr[idx]=arr[i]);
         }
     }
     public List<List<Integer>> permute(int[] nums) {
-        List<Integer> list = new ArrayList();
+        
         List<List<Integer>> ans = new ArrayList();
-        boolean [] visited = new boolean[nums.length];
-        func(nums,0,list,ans,visited);
+        func(nums,0,ans);
         return ans;
     }
 }

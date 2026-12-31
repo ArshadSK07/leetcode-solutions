@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0078-subsets) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0164-maximum-gap) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -579,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/ArshadSK07/leetcode-solutions/tree/master/0455-assign-cookies) |
 ## Memoization
 |  |
